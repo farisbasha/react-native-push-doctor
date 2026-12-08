@@ -30,7 +30,7 @@
     "prettier": "^3.9.10",
     "typescript": "^6.0.3",
     "@babel/core": "^7.25.2",
-    "@babel/preset-env": "^7.25.3",
+    "@babel/preset-env": "^8.1.5",
     "@babel/preset-typescript": "^7.27.0",
     "babel-jest": "^29.7.0"
   },
