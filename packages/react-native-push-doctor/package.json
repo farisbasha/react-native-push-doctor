@@ -198,7 +198,7 @@
     "react": "19.3.0",
     "react-native": "0.88.2",
     "react-native-builder-bob": "^0.44.1",
-    "react-test-renderer": "19.3.0",
+    "react-test-renderer": "19.3.1",
     "@testing-library/react-native": "^14.1.1",
     "react-native-svg": "^15.16.2",
     "react-native-safe-area-context": "^5.5.2",
