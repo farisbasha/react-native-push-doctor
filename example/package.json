@@ -14,7 +14,7 @@
   "dependencies": {
     "@react-native/new-app-screen": "0.88.2",
     "android-oem-settings": "0.1.0",
-    "react": "19.3.0",
+    "react": "19.3.1",
     "react-native": "0.88.2",
     "react-native-push-doctor": "0.1.0",
     "react-native-push-doctor-miui": "0.1.0",

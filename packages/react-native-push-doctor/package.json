@@ -195,7 +195,7 @@
     "@react-native/jest-preset": "0.88.2",
     "@types/react": "^19.2.0",
     "del-cli": "^8.0.1",
-    "react": "19.3.0",
+    "react": "19.3.1",
     "react-native": "0.88.2",
     "react-native-builder-bob": "^0.44.1",
     "react-test-renderer": "19.3.0",
