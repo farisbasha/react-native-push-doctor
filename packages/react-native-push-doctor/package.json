@@ -94,12 +94,12 @@
   ],
   "scripts": {
     "build": "bob build && tsc -p plugin/tsconfig.json && npm run build:cli",
-    "typecheck": "tsc --noEmit && tsc -p plugin/tsconfig.json --noEmit && npm run typecheck:cli",
+    "typecheck": "tsc --noEmit && tsc -p plugin/tsconfig.json --noEmit && tsc -p plugin/tsconfig.test.json && npm run typecheck:cli",
     "test": "node scripts/gen-queries.mjs --check && jest && npm run test:cli",
     "clean": "del-cli lib plugin/build android/build cli/lib",
     "prepack": "npm run build",
     "build:cli": "tsc -p cli/tsconfig.json",
-    "typecheck:cli": "tsc -p cli/tsconfig.json --noEmit && tsc -p cli/test/tsconfig.conformance.json",
+    "typecheck:cli": "tsc -p cli/tsconfig.json --noEmit && tsc -p cli/test/tsconfig.conformance.json && tsc -p cli/test/tsconfig.json",
     "test:cli": "jest -c cli/jest.config.js",
     "prepare": "tsc -p plugin/tsconfig.json && npm run build:cli"
   },

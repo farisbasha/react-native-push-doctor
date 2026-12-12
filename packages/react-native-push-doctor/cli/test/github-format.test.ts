@@ -126,7 +126,7 @@ describe('toGithub', () => {
     expect(lines[0]).toContain(
       'Finding message. Added by: lib-a, lib-b. Fix: Apply the fix.'
     );
-    expect(lines[0].match(/lib-a/g)).toHaveLength(1);
+    expect(lines[0]?.match(/lib-a/g)).toHaveLength(1);
     expect(lines[1]).not.toContain('Added by:');
     expect(lines[1]).not.toContain('Fix:');
   });
