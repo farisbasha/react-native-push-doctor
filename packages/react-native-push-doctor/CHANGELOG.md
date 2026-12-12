@@ -6,6 +6,12 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 
 ## [Unreleased]
 
+### Tests
+
+- `parseJsonWithPositions` is checked for exact 1-based line and column positions (keys, array elements, nested
+  and empty containers, `~0` / `~1` pointer escapes, escaped strings, non-ASCII text, CRLF) and for matching
+  `JSON.parse` values and errors (#16).
+
 ## [0.1.1] - 2026-12-12
 
 No changes to the library's behaviour. This release updates the README and package keywords on the npm page.
