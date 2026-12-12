@@ -1,0 +1,13 @@
+{
+  // Type-checks the CLI tests together with the CLI sources they import.
+  // Jest runs them through a transpile-only transform, so this is the only
+  // place a bad import or type in a test is caught. Not used by the build.
+  "extends": "../tsconfig.json",
+  "compilerOptions": {
+    "noEmit": true,
+    "rootDir": "..",
+    "types": ["node", "jest"]
+  },
+  "include": ["**/*.ts", "../src/**/*.ts", "../src/**/*.json"],
+  "exclude": ["contract-conformance.ts"]
+}
