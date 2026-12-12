@@ -6,12 +6,26 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 
 ## [Unreleased]
 
+## [0.1.1] - 2026-12-12
+
+No changes to the library's behaviour. This release updates the README and package keywords on the npm page.
+
+### Docs
+
+- README: the opening line names the problem (push notifications not arriving on Xiaomi, Samsung, OPPO, vivo and
+  iOS) and says it is for React Native (New Architecture) and Expo; badges for weekly downloads, Expo SDK 52+ and
+  New Architecture only.
+- `package.json` keywords: the most-searched terms (`push notifications not working`, `fcm`, `expo-notifications`,
+  `notifee`, `react-native-firebase`, `dontkillmyapp`) come first.
+
 ### Tests
 
 - GitHub Actions annotation formatting is covered for severity levels, escaping, locations, attribution, fix hints
   and suppressed findings (#17).
 - Every `SRC` entry in `src/sources.ts` is checked for a non-empty `api`, an `https:` URL on an allowed docs
   host and a valid `kind` (#13).
+
+Thanks to @pkray2012 and @bugs0000 for their first contributions.
 
 ## [0.1.0] - 2026-12-08
 
@@ -53,5 +67,6 @@ First public release.
   - `manifest.post-notifications-missing` is `medium` and conditional when no notification library is installed.
 - Jest mock: `react-native-push-doctor/mock`, with every export of the main entry (parity-tested).
 
-[Unreleased]: https://github.com/farisbasha/react-native-push-doctor/compare/react-native-push-doctor@0.1.0...HEAD
+[Unreleased]: https://github.com/farisbasha/react-native-push-doctor/compare/react-native-push-doctor@0.1.1...HEAD
+[0.1.1]: https://github.com/farisbasha/react-native-push-doctor/compare/react-native-push-doctor@0.1.0...react-native-push-doctor@0.1.1
 [0.1.0]: https://github.com/farisbasha/react-native-push-doctor/releases/tag/react-native-push-doctor@0.1.0

@@ -111,7 +111,7 @@
     "android-oem-settings": "0.1.0",
     "react-native": "0.88.2",
     "react-native-builder-bob": "^0.44.1",
-    "react-native-push-doctor": "0.1.0"
+    "react-native-push-doctor": "0.1.1"
   },
   "codegenConfig": {
     "name": "RNPushDoctorMiuiSpec",

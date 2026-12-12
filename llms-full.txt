@@ -19,16 +19,16 @@ Source: https://github.com/farisbasha/react-native-push-doctor
 
 # react-native-push-doctor
 
-**Find out why push notifications don't arrive on a user's phone, then fix it in one tap.**<br>
+**Push notifications not arriving on Xiaomi, Samsung, OPPO or vivo phones, or on iOS? Find out why on the user's phone, then fix it in one tap.**<br>
 Android OEM battery killers (Xiaomi / HyperOS, Samsung, OPPO, vivo, Huawei, Honor, OnePlus, realme), blocked channels,
-FCM priority downgrades and iOS settings, plus a Google Play policy lint for CI.
+FCM priority downgrades and iOS settings, plus a Google Play policy lint for CI. For React Native (New Architecture) and Expo.
 
 [![npm version](https://img.shields.io/npm/v/react-native-push-doctor?style=flat-square&color=3049D1)](https://www.npmjs.com/package/react-native-push-doctor)
-[![npm downloads](https://img.shields.io/npm/dm/react-native-push-doctor?style=flat-square)](https://www.npmjs.com/package/react-native-push-doctor)
+[![npm downloads per week](https://img.shields.io/npm/dw/react-native-push-doctor?style=flat-square)](https://www.npmjs.com/package/react-native-push-doctor)
 [![license MIT](https://img.shields.io/badge/license-MIT-blue?style=flat-square)](https://github.com/farisbasha/react-native-push-doctor/blob/main/LICENSE)
 [![CI](https://img.shields.io/github/actions/workflow/status/farisbasha/react-native-push-doctor/ci.yml?branch=main&style=flat-square&label=CI)](https://github.com/farisbasha/react-native-push-doctor/actions/workflows/ci.yml)
-[![New Architecture](https://img.shields.io/badge/New%20Architecture-TurboModule-6E56CF?style=flat-square)](https://reactnative.dev/architecture/landing-page)
-[![Expo](https://img.shields.io/badge/Expo-config%20plugin-000020?style=flat-square&logo=expo)](#expo)
+[![New Architecture only](https://img.shields.io/badge/New%20Architecture-only%20%28TurboModule%29-6E56CF?style=flat-square)](https://reactnative.dev/architecture/landing-page)
+[![Expo SDK 52+](https://img.shields.io/badge/Expo%20SDK-52%2B-000020?style=flat-square&logo=expo)](#expo)
 [![platforms](https://img.shields.io/badge/platforms-Android%20%7C%20iOS-3ddc84?style=flat-square)](#what-it-checks)
 
 <img src="https://raw.githubusercontent.com/farisbasha/react-native-push-doctor/main/design/overview-rn.png" alt="The notification health screen three times: Android in light theme listing problems ranked by impact, iOS in dark theme with Time Sensitive and Scheduled Summary problems, and a real screenshot from a Samsung Galaxy A22 on Android 13 showing three settings to fix" width="100%">
@@ -1827,7 +1827,7 @@ This monorepo publishes three npm packages. Each has its own changelog
 
 | Package | Changelog | Latest |
 |---|---|---|
-| `react-native-push-doctor` | [packages/react-native-push-doctor/CHANGELOG.md](https://github.com/farisbasha/react-native-push-doctor/blob/main/packages/react-native-push-doctor/CHANGELOG.md) | 0.1.0 |
+| `react-native-push-doctor` | [packages/react-native-push-doctor/CHANGELOG.md](https://github.com/farisbasha/react-native-push-doctor/blob/main/packages/react-native-push-doctor/CHANGELOG.md) | 0.1.1 |
 | `android-oem-settings` | [packages/android-oem-settings/CHANGELOG.md](https://github.com/farisbasha/react-native-push-doctor/blob/main/packages/android-oem-settings/CHANGELOG.md) | 0.1.0 |
 | `react-native-push-doctor-miui` | [packages/react-native-push-doctor-miui/CHANGELOG.md](https://github.com/farisbasha/react-native-push-doctor/blob/main/packages/react-native-push-doctor-miui/CHANGELOG.md) | 0.1.0 |
 
