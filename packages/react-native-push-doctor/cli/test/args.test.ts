@@ -1,6 +1,6 @@
-import { parseArgs, UsageError, type Spec } from '../src/args';
+import { parseArgs, UsageError, type OptionSpec } from '../src/args';
 
-const spec: Spec = {
+const spec: Record<string, OptionSpec> = {
   json: { type: 'boolean', short: 'j' },
   verbose: { type: 'boolean' },
   platform: { type: 'string', short: 'p' },
