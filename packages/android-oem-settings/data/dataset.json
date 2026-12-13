@@ -5566,6 +5566,18 @@
             "model": "SM-A226B",
             "page": "com.android.settings/com.android.settings.SubSettings",
             "note": "adb am start (shell uid, not an app uid); am: launched com.android.settings/.SubSettings"
+          },
+          {
+            "device": "motorola moto g(10)",
+            "rom": "stock",
+            "romVersion": "RRBS31.Q1-3-48-22",
+            "sdk": 30,
+            "date": "2026-12-13",
+            "by": "FranciscoHonorat",
+            "result": "failed",
+            "model": "moto g(10)",
+            "page": "com.motorola.launcher3/com.android.launcher3.CustomizationPanelLauncher",
+            "note": "adb am start (shell uid, not an app uid); am: not-found Error: Activity not started, unable to resolve Intent { act=android.settings.VIEW_ADVANCED_POWER_USAGE_DETAIL dat=package:com.pushdoctor.example flg=0x10000000 }"
           }
         ],
         "notes": "Per-app battery page (Unrestricted / Optimized / Restricted; \"Allow background usage\" on Android 14+). Not a public Settings constant; hidden action string."
@@ -5603,6 +5615,18 @@
             "model": "SM-A226B",
             "page": "com.android.settings/com.android.settings.SubSettings",
             "note": "adb am start (shell uid, not an app uid); am: launched com.android.settings/.SubSettings"
+          },
+          {
+            "device": "motorola moto g(10)",
+            "rom": "stock",
+            "romVersion": "RRBS31.Q1-3-48-22",
+            "sdk": 30,
+            "date": "2026-12-13",
+            "by": "FranciscoHonorat",
+            "result": "failed",
+            "model": "moto g(10)",
+            "page": "com.motorola.launcher3/com.android.launcher3.CustomizationPanelLauncher",
+            "note": "adb am start (shell uid, not an app uid); am: not-found Error: Activity not started, unable to resolve Intent { act=android.settings.VIEW_ADVANCED_POWER_USAGE_DETAIL dat=package:com.pushdoctor.example flg=0x10000000 }"
           }
         ],
         "notes": "Stock Android equivalent of OEM \"allow background activity\": set the app to Unrestricted."
@@ -5683,6 +5707,18 @@
             "model": "SM-A226B",
             "page": "com.android.settings/com.android.settings.Settings$HighPowerApplicationsActivity",
             "note": "adb am start (shell uid, not an app uid); am: launched com.android.settings/.Settings$HighPowerApplicationsActivity"
+          },
+          {
+            "device": "motorola moto g(10)",
+            "rom": "stock",
+            "romVersion": "RRBS31.Q1-3-48-22",
+            "sdk": 30,
+            "date": "2026-12-13",
+            "by": "FranciscoHonorat",
+            "result": "opened",
+            "model": "moto g(10)",
+            "page": "com.android.settings/com.android.settings.Settings$HighPowerApplicationsActivity",
+            "note": "adb am start (shell uid, not an app uid); am: launched com.android.settings/.Settings$HighPowerApplicationsActivity"
           }
         ],
         "notes": "User must switch the filter to \"All apps\" and pick the app."
@@ -5714,6 +5750,18 @@
             "model": "SM-A226B",
             "page": "com.samsung.android.lool/com.samsung.android.sm.battery.ui.mode.BatterySaverSettingsActivity",
             "note": "adb am start (shell uid, not an app uid); am: launched com.samsung.android.lool/com.samsung.android.sm.powermode.ui.PowerModeSettingsActivity"
+          },
+          {
+            "device": "motorola moto g(10)",
+            "rom": "stock",
+            "romVersion": "RRBS31.Q1-3-48-22",
+            "sdk": 30,
+            "date": "2026-12-13",
+            "by": "FranciscoHonorat",
+            "result": "opened",
+            "model": "moto g(10)",
+            "page": "com.android.settings/com.android.settings.Settings$BatterySaverSettingsActivity",
+            "note": "adb am start (shell uid, not an app uid); am: launched com.android.settings/.Settings$BatterySaverSettingsActivity"
           }
         ]
       },
@@ -5743,6 +5791,18 @@
             "model": "SM-A226B",
             "page": "com.samsung.android.lool/com.samsung.android.sm.battery.ui.graph.PowerUsageSummary",
             "note": "adb am start (shell uid, not an app uid); am: launched com.samsung.android.lool/com.samsung.android.sm.battery.ui.graph.DailyUsageGraphActivity"
+          },
+          {
+            "device": "motorola moto g(10)",
+            "rom": "stock",
+            "romVersion": "RRBS31.Q1-3-48-22",
+            "sdk": 30,
+            "date": "2026-12-13",
+            "by": "FranciscoHonorat",
+            "result": "opened",
+            "model": "moto g(10)",
+            "page": "com.android.settings/com.android.settings.Settings$PowerUsageSummaryActivity",
+            "note": "adb am start (shell uid, not an app uid); am: launched com.android.settings/.Settings$PowerUsageSummaryActivity"
           }
         ],
         "notes": "Global battery screen. Fallback for every OEM \"battery\" purpose."
@@ -5786,6 +5846,18 @@
             "model": "SM-A226B",
             "page": "com.android.settings/com.android.settings.Settings$AppNotificationSettingsActivity",
             "note": "adb am start (shell uid, not an app uid); am: launched com.android.settings/.Settings$AppNotificationSettingsActivity"
+          },
+          {
+            "device": "motorola moto g(10)",
+            "rom": "stock",
+            "romVersion": "RRBS31.Q1-3-48-22",
+            "sdk": 30,
+            "date": "2026-12-13",
+            "by": "FranciscoHonorat",
+            "result": "opened",
+            "model": "moto g(10)",
+            "page": "com.android.settings/com.android.settings.Settings$AppNotificationSettingsActivity",
+            "note": "adb am start (shell uid, not an app uid); am: launched com.android.settings/.Settings$AppNotificationSettingsActivity"
           }
         ]
       },
@@ -5825,6 +5897,18 @@
             "model": "SM-A226B",
             "page": "com.android.settings/com.android.settings.Settings$AppNotificationSettingsActivity",
             "note": "adb am start (shell uid, not an app uid); am: launched com.android.settings/.Settings$AppNotificationSettingsActivity"
+          },
+          {
+            "device": "motorola moto g(10)",
+            "rom": "stock",
+            "romVersion": "RRBS31.Q1-3-48-22",
+            "sdk": 30,
+            "date": "2026-12-13",
+            "by": "FranciscoHonorat",
+            "result": "opened",
+            "model": "moto g(10)",
+            "page": "com.android.settings/com.android.settings.Settings$AppNotificationSettingsActivity",
+            "note": "adb am start (shell uid, not an app uid); am: launched com.android.settings/.Settings$AppNotificationSettingsActivity"
           }
         ],
         "notes": "Pre-Oreo extras. The runtime should also add \"app_uid\" = applicationInfo.uid."
@@ -5859,6 +5943,18 @@
             "by": "maintainer (Samsung A22)",
             "result": "opened",
             "model": "SM-A226B",
+            "page": "com.android.settings/com.android.settings.Settings$NotificationAppListActivity",
+            "note": "adb am start (shell uid, not an app uid); am: launched com.android.settings/.Settings$NotificationAppListActivity"
+          },
+          {
+            "device": "motorola moto g(10)",
+            "rom": "stock",
+            "romVersion": "RRBS31.Q1-3-48-22",
+            "sdk": 30,
+            "date": "2026-12-13",
+            "by": "FranciscoHonorat",
+            "result": "opened",
+            "model": "moto g(10)",
             "page": "com.android.settings/com.android.settings.Settings$NotificationAppListActivity",
             "note": "adb am start (shell uid, not an app uid); am: launched com.android.settings/.Settings$NotificationAppListActivity"
           }
@@ -6043,6 +6139,18 @@
             "model": "SM-A226B",
             "page": "com.android.settings/com.android.settings.Settings$ZenModeSettingsActivity",
             "note": "adb am start (shell uid, not an app uid); am: launched com.android.settings/.Settings$ZenModeSettingsActivity"
+          },
+          {
+            "device": "motorola moto g(10)",
+            "rom": "stock",
+            "romVersion": "RRBS31.Q1-3-48-22",
+            "sdk": 30,
+            "date": "2026-12-13",
+            "by": "FranciscoHonorat",
+            "result": "opened",
+            "model": "moto g(10)",
+            "page": "com.android.settings/com.android.settings.Settings$ZenModeSettingsActivity",
+            "note": "adb am start (shell uid, not an app uid); am: launched com.android.settings/.Settings$ZenModeSettingsActivity"
           }
         ]
       },
@@ -6079,6 +6187,18 @@
             "model": "SM-A226B",
             "page": "com.android.settings/com.android.settings.Settings$ZenModeSettingsActivity",
             "note": "adb am start (shell uid, not an app uid); am: launched com.android.settings/.Settings$ZenAccessDetailSettingsActivity"
+          },
+          {
+            "device": "motorola moto g(10)",
+            "rom": "stock",
+            "romVersion": "RRBS31.Q1-3-48-22",
+            "sdk": 30,
+            "date": "2026-12-13",
+            "by": "FranciscoHonorat",
+            "result": "wrong-page",
+            "model": "moto g(10)",
+            "page": "com.android.settings/com.android.settings.Settings$ZenModeSettingsActivity",
+            "note": "adb am start (shell uid, not an app uid); am: launched com.android.settings/.Settings$ZenModeSettingsActivity"
           }
         ],
         "knownFailures": [
@@ -6114,6 +6234,18 @@
             "by": "maintainer (Samsung A22)",
             "result": "opened",
             "model": "SM-A226B",
+            "page": "com.android.settings/com.android.settings.Settings$ZenAccessSettingsActivity",
+            "note": "adb am start (shell uid, not an app uid); am: launched com.android.settings/.Settings$ZenAccessSettingsActivity"
+          },
+          {
+            "device": "motorola moto g(10)",
+            "rom": "stock",
+            "romVersion": "RRBS31.Q1-3-48-22",
+            "sdk": 30,
+            "date": "2026-12-13",
+            "by": "FranciscoHonorat",
+            "result": "opened",
+            "model": "moto g(10)",
             "page": "com.android.settings/com.android.settings.Settings$ZenAccessSettingsActivity",
             "note": "adb am start (shell uid, not an app uid); am: launched com.android.settings/.Settings$ZenAccessSettingsActivity"
           }
@@ -6152,6 +6284,18 @@
             "model": "SM-A226B",
             "page": "com.android.settings/com.android.settings.datausage.AppDataUsageActivity",
             "note": "adb am start (shell uid, not an app uid); am: launched com.android.settings/.datausage.AppDataUsageActivity"
+          },
+          {
+            "device": "motorola moto g(10)",
+            "rom": "stock",
+            "romVersion": "RRBS31.Q1-3-48-22",
+            "sdk": 30,
+            "date": "2026-12-13",
+            "by": "FranciscoHonorat",
+            "result": "opened",
+            "model": "moto g(10)",
+            "page": "com.android.settings/com.android.settings.datausage.AppDataUsageActivity",
+            "note": "adb am start (shell uid, not an app uid); am: launched com.android.settings/.datausage.AppDataUsageActivity"
           }
         ]
       },
@@ -6184,6 +6328,18 @@
             "model": "SM-A226B",
             "page": "com.android.settings/com.android.settings.applications.InstalledAppDetails",
             "note": "adb am start (shell uid, not an app uid); am: launched com.android.settings/.applications.InstalledAppDetailsTop"
+          },
+          {
+            "device": "motorola moto g(10)",
+            "rom": "stock",
+            "romVersion": "RRBS31.Q1-3-48-22",
+            "sdk": 30,
+            "date": "2026-12-13",
+            "by": "FranciscoHonorat",
+            "result": "opened",
+            "model": "moto g(10)",
+            "page": "com.android.settings/com.android.settings.applications.InstalledAppDetails",
+            "note": "adb am start (shell uid, not an app uid); am: launched com.android.settings/.applications.InstalledAppDetails"
           }
         ],
         "notes": "Prefer IntentCompat.createManageUnusedAppRestrictionsIntent at runtime; this entry is the API 30+ form."
@@ -6220,6 +6376,18 @@
             "model": "SM-A226B",
             "page": "com.android.settings/com.android.settings.applications.InstalledAppDetails",
             "note": "adb am start (shell uid, not an app uid); am: launched com.android.settings/.applications.InstalledAppDetailsTop"
+          },
+          {
+            "device": "motorola moto g(10)",
+            "rom": "stock",
+            "romVersion": "RRBS31.Q1-3-48-22",
+            "sdk": 30,
+            "date": "2026-12-13",
+            "by": "FranciscoHonorat",
+            "result": "opened",
+            "model": "moto g(10)",
+            "page": "com.android.settings/com.android.settings.applications.InstalledAppDetails",
+            "note": "adb am start (shell uid, not an app uid); am: launched com.android.settings/.applications.InstalledAppDetails"
           }
         ],
         "notes": "Universal last-but-three fallback (XXPermissions chain: app details -> manage applications -> application settings -> settings)."
@@ -6253,6 +6421,18 @@
             "by": "maintainer (Samsung A22)",
             "result": "opened",
             "model": "SM-A226B",
+            "page": "com.android.settings/com.android.settings.Settings$ManageApplicationsActivity",
+            "note": "adb am start (shell uid, not an app uid); am: launched com.android.settings/.Settings$ManageApplicationsActivity"
+          },
+          {
+            "device": "motorola moto g(10)",
+            "rom": "stock",
+            "romVersion": "RRBS31.Q1-3-48-22",
+            "sdk": 30,
+            "date": "2026-12-13",
+            "by": "FranciscoHonorat",
+            "result": "opened",
+            "model": "moto g(10)",
             "page": "com.android.settings/com.android.settings.Settings$ManageApplicationsActivity",
             "note": "adb am start (shell uid, not an app uid); am: launched com.android.settings/.Settings$ManageApplicationsActivity"
           }
@@ -6289,6 +6469,18 @@
             "model": "SM-A226B",
             "page": "com.android.settings/com.android.settings.Settings$ManageApplicationsActivity",
             "note": "adb am start (shell uid, not an app uid); am: launched com.android.settings/.Settings$ManageApplicationsActivity"
+          },
+          {
+            "device": "motorola moto g(10)",
+            "rom": "stock",
+            "romVersion": "RRBS31.Q1-3-48-22",
+            "sdk": 30,
+            "date": "2026-12-13",
+            "by": "FranciscoHonorat",
+            "result": "opened",
+            "model": "moto g(10)",
+            "page": "com.android.settings/com.android.settings.Settings$ManageApplicationsActivity",
+            "note": "adb am start (shell uid, not an app uid); am: launched com.android.settings/.Settings$ManageApplicationsActivity"
           }
         ]
       },
@@ -6321,6 +6513,18 @@
             "by": "maintainer (Samsung A22)",
             "result": "opened",
             "model": "SM-A226B",
+            "page": "com.android.settings/com.android.settings.homepage.SettingsHomepageActivity",
+            "note": "adb am start (shell uid, not an app uid); am: launched com.android.settings/.homepage.SettingsHomepageActivity"
+          },
+          {
+            "device": "motorola moto g(10)",
+            "rom": "stock",
+            "romVersion": "RRBS31.Q1-3-48-22",
+            "sdk": 30,
+            "date": "2026-12-13",
+            "by": "FranciscoHonorat",
+            "result": "opened",
+            "model": "moto g(10)",
             "page": "com.android.settings/com.android.settings.homepage.SettingsHomepageActivity",
             "note": "adb am start (shell uid, not an app uid); am: launched com.android.settings/.homepage.SettingsHomepageActivity"
           }

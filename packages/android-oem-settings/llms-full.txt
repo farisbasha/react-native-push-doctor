@@ -320,6 +320,10 @@ rules: patch = verification records or sources only, minor = new candidates or m
 
 ## [Unreleased]
 
+### Added
+
+- Real-device `verified` records for Motorola Moto G10 (Android 11, SDK 30, stock ROM): 14 AOSP screens opened, 2 not found (`VIEW_ADVANCED_POWER_USAGE_DETAIL`, confirming `minSdk: 31`), 1 wrong page (`aosp.dnd.policy-access-detail`).
+
 ## [0.1.0] - 2026-12-08
 
 First public release. `datasetVersion` 0.1.0, `schemaVersion` 1.
