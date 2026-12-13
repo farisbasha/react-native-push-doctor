@@ -34,6 +34,8 @@ jobs:
   publish:
     runs-on: ubuntu-latest
     timeout-minutes: 20
+    env:
+      NODE_AUTH_TOKEN: ${{ secrets.NPM_TOKEN }}
     steps:
       - uses: actions/checkout@v7
       - uses: actions/setup-node@v7
@@ -70,10 +72,12 @@ jobs:
         run: |
           npm pack --dry-run --json --ignore-scripts --workspace "${{ steps.meta.outputs.pkg }}" > pack.json
           node -e 'const f=require("./pack.json")[0].files.map(x=>x.path); if(!f.some(p=>p.startsWith("lib/"))){console.error("lib/ missing from tarball");process.exit(1)} console.log(f.length+" files")'
+      - name: Skip npm publish without NPM_TOKEN
+        if: env.NODE_AUTH_TOKEN == ''
+        run: echo "::notice::NPM_TOKEN is not set; skipping npm publish (packages are published manually)."
       - name: Publish with provenance
+        if: env.NODE_AUTH_TOKEN != ''
         run: npm publish --workspace "${{ steps.meta.outputs.pkg }}" --provenance --access public ${{ (github.event_name == 'workflow_dispatch' && inputs.dry-run) && '--dry-run' || '' }}
-        env:
-          NODE_AUTH_TOKEN: ${{ secrets.NPM_TOKEN }}
       - name: GitHub release
         if: github.event_name == 'push'
         env:
