@@ -1,6 +1,6 @@
 {
   "name": "android-oem-settings",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Versioned, sourced dataset of Android OEM settings screens (autostart, battery optimization, background activity, sleeping apps) for Xiaomi/HyperOS/MIUI, Samsung One UI, OPPO/ColorOS, realme, OnePlus, vivo, Huawei, Honor and more, with ordered candidate intents, ROM detection and real-device verification records.",
   "main": "./lib/commonjs/index.js",
   "module": "./lib/module/index.js",
