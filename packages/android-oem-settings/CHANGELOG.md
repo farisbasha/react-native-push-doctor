@@ -7,9 +7,13 @@ rules: patch = verification records or sources only, minor = new candidates or m
 
 ## [Unreleased]
 
+## [0.1.1] - 2026-12-14
+
+`datasetVersion` 0.1.1 (verification records only).
+
 ### Added
 
-- Real-device `verified` records for Motorola Moto G10 (Android 11, SDK 30, stock ROM): 14 AOSP screens opened, 2 not found (`VIEW_ADVANCED_POWER_USAGE_DETAIL`, confirming `minSdk: 31`), 1 wrong page (`aosp.dnd.policy-access-detail`).
+- Real-device `verified` records for Motorola Moto G10 (Android 11, SDK 30, stock ROM): 14 AOSP screens opened, 2 not found (`VIEW_ADVANCED_POWER_USAGE_DETAIL`, confirming `minSdk: 31`), 1 wrong page (`aosp.dnd.policy-access-detail`). Thanks to @FranciscoHonorat for the first device contribution (#24).
 
 ## [0.1.0] - 2026-12-08
 
@@ -44,5 +48,6 @@ First public release. `datasetVersion` 0.1.0, `schemaVersion` 1.
 - `verified` records for Samsung One UI 5.1 (SDK 33) from a Galaxy A22 run: 21 screens opened, 7 not found, 1 wrong page.
   Other makers have no records yet: a record is only added after a real device opened the screen.
 
-[Unreleased]: https://github.com/farisbasha/react-native-push-doctor/compare/android-oem-settings@0.1.0...HEAD
+[Unreleased]: https://github.com/farisbasha/react-native-push-doctor/compare/android-oem-settings@0.1.1...HEAD
+[0.1.1]: https://github.com/farisbasha/react-native-push-doctor/compare/android-oem-settings@0.1.0...android-oem-settings@0.1.1
 [0.1.0]: https://github.com/farisbasha/react-native-push-doctor/releases/tag/android-oem-settings@0.1.0

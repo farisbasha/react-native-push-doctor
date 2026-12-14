@@ -6,6 +6,15 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 
 ## [Unreleased]
 
+## [0.1.2] - 2026-12-14
+
+Updates the bundled `android-oem-settings` to 0.1.1, which adds real-device `verified` records for Motorola
+Moto G10 (Android 11). No change to the library's behaviour.
+
+### Changed
+
+- Depends on `android-oem-settings` 0.1.1 (was 0.1.0).
+
 ### Tests
 
 - `parseJsonWithPositions` is checked for exact 1-based line and column positions (keys, array elements, nested
@@ -73,6 +82,7 @@ First public release.
   - `manifest.post-notifications-missing` is `medium` and conditional when no notification library is installed.
 - Jest mock: `react-native-push-doctor/mock`, with every export of the main entry (parity-tested).
 
-[Unreleased]: https://github.com/farisbasha/react-native-push-doctor/compare/react-native-push-doctor@0.1.1...HEAD
+[Unreleased]: https://github.com/farisbasha/react-native-push-doctor/compare/react-native-push-doctor@0.1.2...HEAD
+[0.1.2]: https://github.com/farisbasha/react-native-push-doctor/compare/react-native-push-doctor@0.1.1...react-native-push-doctor@0.1.2
 [0.1.1]: https://github.com/farisbasha/react-native-push-doctor/compare/react-native-push-doctor@0.1.0...react-native-push-doctor@0.1.1
 [0.1.0]: https://github.com/farisbasha/react-native-push-doctor/releases/tag/react-native-push-doctor@0.1.0
