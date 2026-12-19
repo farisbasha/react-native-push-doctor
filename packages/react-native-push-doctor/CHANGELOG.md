@@ -6,6 +6,10 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 
 ## [Unreleased]
 
+### Tests
+
+- Cover telemetry opt-out, automatic flushing, callback exceptions and failed requests (#12).
+
 ## [0.1.2] - 2026-12-14
 
 Updates the bundled `android-oem-settings` to 0.1.1, which adds real-device `verified` records for Motorola
