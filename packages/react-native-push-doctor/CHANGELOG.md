@@ -4,7 +4,7 @@ All notable changes to `react-native-push-doctor` are documented here.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and this project adheres to
 [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
-## [Unreleased]
+## [0.1.3] - 2026-12-21
 
 - npm keywords: multi-word keywords are now hyphenated (`battery-optimization`, `push-notifications-not-working`), because npm strips the spaces and the run-together words never matched a search.
 
@@ -84,7 +84,7 @@ First public release.
   - `manifest.post-notifications-missing` is `medium` and conditional when no notification library is installed.
 - Jest mock: `react-native-push-doctor/mock`, with every export of the main entry (parity-tested).
 
-[Unreleased]: https://github.com/farisbasha/react-native-push-doctor/compare/react-native-push-doctor@0.1.2...HEAD
+[0.1.3]: https://github.com/farisbasha/react-native-push-doctor/compare/react-native-push-doctor@0.1.2...react-native-push-doctor@0.1.3
 [0.1.2]: https://github.com/farisbasha/react-native-push-doctor/compare/react-native-push-doctor@0.1.1...react-native-push-doctor@0.1.2
 [0.1.1]: https://github.com/farisbasha/react-native-push-doctor/compare/react-native-push-doctor@0.1.0...react-native-push-doctor@0.1.1
 [0.1.0]: https://github.com/farisbasha/react-native-push-doctor/releases/tag/react-native-push-doctor@0.1.0
