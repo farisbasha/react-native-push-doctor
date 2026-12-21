@@ -6,6 +6,8 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 
 ## [Unreleased]
 
+- npm keywords: multi-word keywords are now hyphenated (`battery-optimization`, `push-notifications-not-working`), because npm strips the spaces and the run-together words never matched a search.
+
 ## [0.1.2] - 2026-12-14
 
 Updates the bundled `android-oem-settings` to 0.1.1, which adds real-device `verified` records for Motorola
