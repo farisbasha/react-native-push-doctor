@@ -59,6 +59,28 @@ for (const item of report.items) {
 
 Pick the profile from what the app does: `chat`, `calling`, `alarm`, `delivery-orders`, `reminders`, `marketing`.
 
+## Verify the result (run these; do not assume)
+
+1. The app was rebuilt natively (Expo: `npx expo prebuild` / `npx expo run:android`, or an EAS build; bare: `pod install`
+   and a native build). A JS reload is not enough.
+2. `diagnose()` returns more than one item and `report.device.rom` is a real ROM id. A single `device.info` item means
+   the native module is missing (Expo Go, web, or no rebuild).
+3. `npx react-native-push-doctor --profile <type>` from the app root: exit code 0 = nothing at or above `--fail-on`,
+   1 = findings, 2 = usage or config error. Read the findings rather than only the exit code.
+4. Tests use the shipped mock (`react-native-push-doctor/mock`) and pass.
+5. If you could not build or run the app, say so and list these steps for the developer. Do not claim it works.
+
+## Facts (do not guess these)
+
+- npm `react-native-push-doctor`. It needs the New Architecture: React Native 0.76+, Expo SDK 52+ (development
+  builds, not Expo Go). The example app runs on React Native 0.89.
+- Config plugin name: `react-native-push-doctor`. Restricted options (`batteryExemptionRequest`, `fullScreenIntent`,
+  `exactAlarm`) are off by default.
+- Status values: `ok`, `problem`, `unknown`, `not_applicable`. `fix()` result: `opened` (which screen) and
+  `stateChanged` (`true` / `false` / `'unknown'`).
+- "Verified" OEM screens are only the ones opened on a real phone (Samsung One UI 5.1 and stock Android on a Galaxy A22,
+  plus a Moto G10 on Android 11). Every other maker's screens are unverified candidates.
+
 ## Rules for code you write
 
 - Never treat `unknown` as `ok`, and never invent a boolean for autostart / sleeping apps.

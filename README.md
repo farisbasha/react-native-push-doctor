@@ -93,7 +93,15 @@ if (worst) {
 }
 ```
 
-Before you ship, in CI:
+Check that it works (after rebuilding the native app, not a JS reload):
+
+```ts
+const report = await diagnose({ profile: 'chat' });
+console.log(report.device.romName, report.score, report.items.length);
+// One item with id 'device.info' means the native module is not in this build (Expo Go, web, not rebuilt).
+```
+
+Before you ship, in CI (exit code 1 when a finding is at or above `--fail-on`, default `high`):
 
 ```sh
 npx react-native-push-doctor --profile chat --sarif -o push-doctor.sarif
@@ -814,6 +822,38 @@ send a high-priority message.
 
 `batteryExemptionRequest` is off (the Play-safe default), so `fix()` opens the list screen instead. Turn it on only
 if your app qualifies under the policy.
+</details>
+
+<details>
+<summary><b>Old Architecture or React Native below 0.76</b></summary>
+
+`react-native-push-doctor` is a TurboModule. It is built and tested only on the New Architecture, which is the default
+from React Native 0.76 and the only option from 0.82. On older apps, upgrade React Native or turn on the New
+Architecture (`newArchEnabled=true` in `android/gradle.properties`, `RCT_NEW_ARCH_ENABLED=1 pod install`). The
+`android-oem-settings` dataset has no such requirement and works in any JS runtime.
+</details>
+
+<details>
+<summary><b>Expo: plugin options (<code>batteryExemptionRequest</code>, <code>fullScreenIntent</code>…) have no effect</b></summary>
+
+Config plugins run at build time. After you change the plugin entry in `app.json`, run `npx expo prebuild --clean`
+or start a new EAS build, then check the merged manifest with `npx react-native-push-doctor`.
+</details>
+
+<details>
+<summary><b>Samsung: pressing BACK in Settings goes to an earlier Settings page, not to the app</b></summary>
+
+Some Samsung pages open in the Settings app's own task, so BACK walks through that task's history first. `fix()` still
+resolves and re-checks as soon as your app comes back to the foreground, so the user can also switch back with the
+recent-apps button. Seen on a Galaxy A22 (One UI 5.1); see [DEVICE-RESULTS.md](./DEVICE-RESULTS.md).
+</details>
+
+<details>
+<summary><b>CLI: targetSdk shows "at least …" or <code>could not evaluate</code></b></summary>
+
+The CLI could not read `targetSdkVersion` from `android/build.gradle` or `expo-build-properties`, so it used the React
+Native template or Expo SDK default for your version (`lowerBound: true`). Run it from the app root, or after
+`npx expo prebuild`, so it can read the real value. `--strict` turns "could not evaluate" into a failure.
 </details>
 
 <details>

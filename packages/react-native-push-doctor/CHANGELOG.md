@@ -12,6 +12,13 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
   readable `build.gradle` gets an exact value instead of "at least 36". Bundled policy data is now `2026.12.23`.
 - The example app runs on React Native 0.89.1.
 
+### Docs
+
+- README quick start: how to check that the native module is in the build, and the CLI exit code. New troubleshooting
+  entries: the Old Architecture, Expo plugin options without prebuild, Samsung Settings BACK behaviour, and CLI
+  "at least" targetSdk values.
+- AGENTS.md: "Verify the result" steps and a "Facts" list for coding agents.
+
 ### Tests
 
 - Cover telemetry opt-out, automatic flushing, callback exceptions and failed requests (#12).
