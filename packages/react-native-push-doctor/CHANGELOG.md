@@ -6,6 +6,12 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 
 ## [Unreleased]
 
+### Compatibility
+
+- React Native 0.89: the CLI knows the 0.89 template default (`targetSdkVersion = 37`), so an RN 0.89 app without a
+  readable `build.gradle` gets an exact value instead of "at least 36". Bundled policy data is now `2026.12.23`.
+- The example app runs on React Native 0.89.1.
+
 ### Tests
 
 - Cover telemetry opt-out, automatic flushing, callback exceptions and failed requests (#12).

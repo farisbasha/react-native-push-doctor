@@ -377,9 +377,9 @@ exports[`bare RN + notify-kit, merged manifest + merger report JSON output match
     },
   ],
   "policy": {
-    "date": "2026-12-08",
+    "date": "2026-12-23",
     "origin": "bundled",
-    "version": "2026.12.08",
+    "version": "2026.12.23",
   },
   "profiles": [
     "chat",
@@ -573,7 +573,7 @@ exports[`bare RN + notify-kit, merged manifest + merger report SARIF 2.1.0 valid
         },
       ],
       "properties": {
-        "policyVersion": "2026.12.08",
+        "policyVersion": "2026.12.23",
         "profiles": [
           "chat",
         ],
@@ -1943,7 +1943,7 @@ Fix: Remove USE_EXACT_ALARM unless the app is an alarm clock, timer or calendar 
 `;
 
 exports[`bare RN + notify-kit, merged manifest + merger report text output (snapshot) and exit code 1 1`] = `
-"react-native-push-doctor 0.0.0-test | React Native (bare) | profile: chat | policy 2026.12.08
+"react-native-push-doctor 0.0.0-test | React Native (bare) | profile: chat | policy 2026.12.23
 manifest android/app/src/main/AndroidManifest.xml | merged
   android/app/build/intermediates/merged_manifests/release/processReleaseManifest/AndroidManifest.xml
   | mergerReport android/app/build/outputs/logs/manifest-merger-release-report.txt | libraries 2
@@ -2031,7 +2031,7 @@ Summary  1 critical | 2 high | 3 medium | 3 low | 0 info
 `;
 
 exports[`lint-payload bad FCM v1 payload (snapshot) exits 1 1`] = `
-"react-native-push-doctor 0.0.0-test · payload lint · profile: not set · policy 2026.12.08
+"react-native-push-doctor 0.0.0-test · payload lint · profile: not set · policy 2026.12.23
 payload payloads/fcm-v1-bad.json · formats fcm-v1 · messages 1
 
 Payload
