@@ -1,8 +1,8 @@
 {
   "$schema": "../../schema/policy-data.schema.json",
   "schemaVersion": 1,
-  "version": "2026.12.08",
-  "date": "2026-12-08",
+  "version": "2026.12.23",
+  "date": "2026-12-23",
   "sources": {
     "apns-bg-updates": {
       "title": "Pushing background updates to your app",
@@ -420,6 +420,10 @@
       },
       "0.88": {
         "targetSdk": 36,
+        "compileSdk": 37
+      },
+      "0.89": {
+        "targetSdk": 37,
         "compileSdk": 37
       }
     }

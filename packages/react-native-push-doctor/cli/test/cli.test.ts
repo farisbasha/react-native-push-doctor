@@ -940,6 +940,23 @@ describe('real-world Expo app without node_modules (found running against a prod
       report.findings.find((f) => f.ruleId === 'policy.target-sdk-minimum')
     ).toMatchObject({ severity: 'low', confidence: 'low' });
   });
+  test('React Native 0.89 template default is targetSdk 37 (exact, not a lower bound)', async () => {
+    const root = makeProject(
+      bare(['POST_NOTIFICATIONS'], {
+        deps: {
+          'react-native': '0.89.1',
+          '@react-native-firebase/messaging': '22.0.0',
+        },
+        gradle: false,
+      })
+    );
+    const { project } = await check(root);
+    expect(project.android.targetSdk).toEqual({
+      value: 37,
+      confidence: 'low',
+      source: 'React Native 0.89 template default',
+    });
+  });
 });
 
 test('--profile accepts comma-separated and repeated values; least severe wins', async () => {
