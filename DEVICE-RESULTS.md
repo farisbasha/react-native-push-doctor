@@ -57,3 +57,26 @@ The run made no hidden-API access log lines. Pass.
 - **Skipped:** `aosp.channel-notifications.channel`, because a shell launch cannot pass the channel id. The in-app `fix()` opens it.
 
 The records are in `packages/android-oem-settings/dataset-src/verified.json`.
+
+## Re-check on 23 Dec 2026: React Native 0.89.1
+
+The same phone (Samsung Galaxy A22, Android 13 / API 33, One UI 5.1.0) ran the example app built on React Native 0.89.1
+(New Architecture, debug build with the JS bundle embedded, arm64-v8a, `react-native-push-doctor` 0.1.3 code).
+
+- **diagnose(), `chat` profile, fresh install:** score 38. Problems: notification permission denied (critical),
+  hibernation eligible and battery optimized. The `oem.autostart`, `oem.battery` and `oem.sleeping-apps` items are
+  unknown, the same as on 8 Dec. After `pm grant POST_NOTIFICATIONS`, the permission item is ok and the score is 78.
+- **fix():** `oem.sleeping-apps` opened `samsung.sleeping-apps.checkable-app-list`, `oem.battery` opened
+  `samsung.battery.lool-battery-activity`, and `android.battery.optimized` opened
+  `aosp.battery-usage-detail.view-advanced` (the restricted request was skipped because its flag is off). With the
+  phone unlocked, each call resolved in about 5 s after the app came back.
+- **Screens:** `verify-on-device.mjs --maker samsung --include-aosp --include-restricted` ran on all 32 candidates.
+  The 21 screens that opened on 8 Dec landed on the same activities, and the same 7 China-ROM, legacy and API 34
+  candidates were not found. Two candidates need care, and both were reviewed by hand as on 8 Dec:
+  `aosp.dnd.policy-access-detail` still lands on the general Do Not Disturb page (the script proposed "opened"; it stays
+  wrong-page). `aosp.channel-notifications.channel` was launched from the shell this time, with a placeholder channel id,
+  and landed on the all-apps notification list. That does not verify the in-app path, which passes a real channel id,
+  so it stays unrecorded. No `verified[]` records changed.
+
+One test note: if the phone locks while a settings screen is open, the app cannot come back to the foreground. `fix()`
+then resolves only after its re-check timeout, with the screen that opened still reported correctly.

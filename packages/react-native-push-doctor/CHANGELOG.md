@@ -4,7 +4,13 @@ All notable changes to `react-native-push-doctor` are documented here.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and this project adheres to
 [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
-## [Unreleased]
+## [0.1.4] - 2026-12-24
+
+### Compatibility
+
+- React Native 0.89: the CLI knows the 0.89 template default (`targetSdkVersion = 37`), so an RN 0.89 app without a
+  readable `build.gradle` gets an exact value instead of "at least 36". Bundled policy data is now `2026.12.23`.
+- The example app runs on React Native 0.89.1.
 
 ### Docs
 
@@ -16,6 +22,8 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 ### Tests
 
 - Cover telemetry opt-out, automatic flushing, callback exceptions and failed requests (#12).
+
+Thanks to @Abolfazlrwm for the telemetry tests (#27).
 
 ## [0.1.3] - 2026-12-21
 
@@ -97,6 +105,7 @@ First public release.
   - `manifest.post-notifications-missing` is `medium` and conditional when no notification library is installed.
 - Jest mock: `react-native-push-doctor/mock`, with every export of the main entry (parity-tested).
 
+[0.1.4]: https://github.com/farisbasha/react-native-push-doctor/compare/react-native-push-doctor@0.1.3...react-native-push-doctor@0.1.4
 [0.1.3]: https://github.com/farisbasha/react-native-push-doctor/compare/react-native-push-doctor@0.1.2...react-native-push-doctor@0.1.3
 [0.1.2]: https://github.com/farisbasha/react-native-push-doctor/compare/react-native-push-doctor@0.1.1...react-native-push-doctor@0.1.2
 [0.1.1]: https://github.com/farisbasha/react-native-push-doctor/compare/react-native-push-doctor@0.1.0...react-native-push-doctor@0.1.1
