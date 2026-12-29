@@ -141,7 +141,7 @@
   "devDependencies": {
     "ajv": "^8.20.0",
     "ajv-formats": "^3.0.1",
-    "react-native-builder-bob": "^0.44.1"
+    "react-native-builder-bob": "^0.44.2"
   },
   "jest": {
     "testEnvironment": "node",
